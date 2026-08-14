@@ -1,0 +1,14 @@
+# Environment variables
+.env
+
+# Python compilation files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Testing scripts
+test_accuracy.py
+
+# IMPORTANT: Do NOT ignore chroma_db/ because we want to deploy the pre-built vector index!
+# If chroma_db/ is ignored, Streamlit Community Cloud will crash trying to rebuild it on startup.
